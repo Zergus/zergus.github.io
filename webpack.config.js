@@ -1,41 +1,15 @@
-const HtmlWebpackPlugin = require("html-webpack-plugin");
-const CopyPlugin = require("copy-webpack-plugin");
-const path = require("path");
+const path = require("node:path");
 
+// Compile the render function for Node. GitHub Pages receives only static files.
 module.exports = {
-  entry: "./src/index.tsx",
+  target: "node",
+  entry: "./src/components/CV.tsx",
+  externals: { react: "commonjs react" },
   output: {
-    path: path.resolve(__dirname, "./build"), // Output to root directory
-    filename: "bundle.[contenthash].js",
+    path: path.resolve(__dirname, "node_modules/.cache/cv"),
+    filename: "render.cjs",
+    library: { type: "commonjs2" },
   },
-  module: {
-    rules: [
-      {
-        test: /\.(ts|tsx)$/,
-        use: "babel-loader",
-        exclude: /node_modules/,
-      },
-      {
-        test: /\.css$/,
-        use: ["style-loader", "css-loader", "postcss-loader"],
-      },
-    ],
-  },
-  resolve: {
-    extensions: [".tsx", ".ts", ".js"],
-  },
-  plugins: [
-    new HtmlWebpackPlugin({
-      template: "./src/index.html",
-      filename: "./index.html",
-    }),
-    new CopyPlugin({
-      patterns: [
-        { from: "src/404.html", to: "404.html" },
-      ],
-    }),
-  ],
-  devServer: {
-    historyApiFallback: true,
-  },
+  module: { rules: [{ test: /\.tsx?$/, use: "babel-loader", exclude: /node_modules/ }] },
+  resolve: { extensions: [".tsx", ".ts", ".js"] },
 };

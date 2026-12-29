@@ -1,44 +1,59 @@
 {
   "en": {
     "name": "Serhii Melnyk",
-    "title": "Lead Frontend Engineer | AI Engineering Automation | Software Architecture",
+    "title": "Staff Software Engineer | Frontend Architecture • React • TypeScript | AI Agents & Developer Productivity",
     "profile": {
       "paragraphs": [
-        "15+ years of engineering and 8+ years of technical leadership. My motto is \"Test AI output, not your luck.\"",
-        "Primarily use TypeScript, Claude Code, Antigravity CLI, and Codex. Early adopter of AI-assisted development since 2022. My passion is designing engineering automation systems."
+        "I'm a Staff Software Engineer with 15+ years of experience in software development and 8+ years in technical leadership, specializing in frontend architecture, developer productivity and AI-assisted software engineering.",
+        "I've architected 20+ applications from scratch, led distributed engineering teams of up to 10 engineers and worked on products serving millions of users.",
+        "Since 2022, I've been exploring how AI can improve the software development lifecycle. Today, I design multi-agent engineering systems that automate development tasks, validate results and measure their own performance.",
+        "My engineering philosophy is simple. Test AI output, not your luck."
       ],
       "achievements": {
         "heading": "Achievements:",
         "items": [
-          "Architected 20+ applications from scratch.",
-          "Developed multi-agent AI engineering automation with recursive self-improvement.",
+          "Built a multi-agent engineering system with automated checks and mandatory human approval.",
           "Piloted AI workflows on a project serving 20M users with 200 contributors.",
           "Developed an AI-assisted refactoring workflow using Playwright visual regression testing to modernize shared application components while preserving existing behavior.",
           "Automated large-scale framework migrations using AST-based codemods."
         ]
       },
       "highlights": [
-        "Current Tech Stack: TypeScript, React, Node.js, AI agent orchestration.",
-        "Languages from past projects: Ruby, PHP, Python, CoffeeScript, C#.",
-        "Current Interests: fully automated AI SDLC"
-      ],
-      "closing": "Intrigued? Let's talk about how I can add value to your team or project."
+        "Core expertise — React, TypeScript, Node.js, frontend architecture and AI agent orchestration."
+      ]
     },
     "jobs": [
       {
         "title": "Staff Engineer",
         "company": "Trinetix",
         "years": "Oct 2022 - Present",
-        "achievements": {
-          "heading": "Most notable achievements:",
-          "items": [
-            "Designed and implemented a multi-agent engineering workflow automating ticket analysis, planning, implementation, testing and review, with telemetry-driven self-improvement and mandatory human approval.",
-            "Piloted AI subagent configurations covering rules, skills, workflows, linters, and observability. The project has ~200 contributors and serves ~20M users.",
-            "Optimized DOM rendering and web animations to achieve near-native performance on resource-constrained devices.",
-            "Designed an extensible advertising framework integrating multiple ad providers through a unified interface and reusable React components."
-          ]
-        },
-        "description": "Led distributed engineering teams of 5–10 engineers, coordinated technical delivery across regions, conducted technical interviews and mentored engineers."
+        "groups": [
+          {
+            "heading": "AI Engineering & Developer Productivity",
+            "items": [
+              "Designed and implemented a multi-agent workflow automating ticket analysis, planning, implementation, testing and code review.",
+              "Built deterministic agent orchestration with automated validation, telemetry-driven improvements and mandatory human approval.",
+              "Piloted AI-assisted engineering workflows on a project with approximately 200 contributors serving 20 million users.",
+              "Developed AI-assisted refactoring workflows using Playwright visual regression testing.",
+              "Implemented AI workflow benchmarking and performance monitoring."
+            ]
+          },
+          {
+            "heading": "Frontend Architecture & Performance",
+            "items": [
+              "Designed a reusable React advertising framework integrating multiple advertising providers.",
+              "Optimized DOM rendering and animations for resource-constrained devices.",
+              "Automated frontend migrations from AngularJS to Preact and React using AST-based codemods."
+            ]
+          },
+          {
+            "heading": "Technical Leadership",
+            "items": [
+              "Led distributed engineering teams of 5–10 engineers across multiple regions.",
+              "Conducted technical interviews, mentored engineers and coordinated technical delivery."
+            ]
+          }
+        ]
       },
       {
         "title": "Web Development Team Lead",
@@ -79,111 +94,53 @@
     ],
     "skills": [
       {
-        "category": "AI",
-        "skills": [
-          "Claude Code",
-          "Claude Design",
-          "Antigravity",
-          "Antigravity CLI",
-          "Codex CLI",
-          "ChatGPT",
-          "Cursor",
-          "Copilot",
-          "OpenAI API",
-          "Gemini API",
-          "MCP servers",
-          "Rules, skills, workflows, observability"
-        ]
-      },
-      {
-        "category": "Soft Skills",
-        "skills": [
-          "Communication",
-          "Management",
-          "Documentation"
-        ]
-      },
-      {
-        "category": "Programming Languages",
+        "category": "Core Engineering",
         "skills": [
           "TypeScript",
           "JavaScript",
-          "PHP",
-          "Ruby",
-          "CoffeeScript"
-        ]
-      },
-      {
-        "category": "Frameworks & Libraries",
-        "skills": [
           "React",
-          "Preact",
           "Next.js",
-          "Ember.js",
-          "Angular",
-          "AngularJS"
+          "Node.js"
         ]
       },
       {
-        "category": "CSS Preprocessors & Libraries",
+        "category": "AI Engineering",
         "skills": [
-          "CSS",
-          "Sass",
-          "Less",
-          "Styled Components",
-          "Bootstrap",
-          "MUI",
-          "Ant Design"
+          "AI Agents",
+          "Multi-Agent Orchestration",
+          "MCP",
+          "OpenAI API",
+          "Gemini API",
+          "AI Evaluation"
         ]
       },
       {
-        "category": "State Management",
+        "category": "AI Development Tools",
         "skills": [
-          "Redux",
-          "RxJS",
-          "Recoil"
+          "Claude Code",
+          "Codex",
+          "Antigravity",
+          "Cursor",
+          "Copilot"
         ]
       },
       {
-        "category": "Testing Tools",
+        "category": "Architecture",
         "skills": [
+          "Software Architecture",
+          "Frontend Architecture",
+          "Performance Optimization",
+          "AST Transformations"
+        ]
+      },
+      {
+        "category": "Developer Productivity",
+        "skills": [
+          "Engineering Automation",
           "Playwright",
-          "Karma",
-          "Mocha",
-          "Jest",
-          "Jasmine",
-          "Enzyme",
-          "TestCafe",
-          "Protractor",
-          "Cypress"
-        ]
-      },
-      {
-        "category": "Bundling Tools",
-        "skills": [
-          "Vite",
-          "Webpack",
-          "Rollup",
-          "Turborepo",
-          "Lerna"
-        ]
-      },
-      {
-        "category": "Specialized Libraries and Tools",
-        "skills": [
-          "Mapbox",
-          "Chart.js",
-          "turf",
-          "codemod",
-          "jscodeshift"
-        ]
-      },
-      {
-        "category": "DevOps and Integration Tools",
-        "skills": [
+          "Codemods",
           "GitHub Actions",
-          "Slack API",
-          "LaunchDarkly"
+          "CI/CD"
         ]
       },
       {
@@ -191,7 +148,37 @@
         "skills": [
           "Sentry",
           "Datadog",
-          "New Relic"
+          "New Relic",
+          "AI Workflow Telemetry"
+        ]
+      },
+      {
+        "category": "Technical Leadership",
+        "skills": [
+          "Team Leadership",
+          "Mentoring",
+          "Technical Interviews",
+          "Performance Reviews"
+        ]
+      },
+      {
+        "category": "Previous Technologies",
+        "skills": [
+          "AngularJS",
+          "Angular",
+          "Preact",
+          "Ember.js",
+          "CoffeeScript",
+          "Ruby",
+          "PHP",
+          "Python",
+          "C#",
+          "Protractor",
+          "Jasmine",
+          "Karma",
+          "Enzyme",
+          "Recoil",
+          "Lerna"
         ]
       }
     ],
@@ -235,48 +222,92 @@
         "level": "Native"
       }
     ],
-    "hobbies": "I've built and own a tabletop games club in Kyiv, serving ~200 guests/month. I love spending my time evolving the service that the club provides by developing AI-assisted solutions for guests (booking bots and applications). The gym is where I go when there's free time, and I love skiing and painting miniatures."
+    "hobbies": "I've built and own a tabletop games club in Kyiv, serving ~200 guests/month. I love spending my time evolving the service that the club provides by developing AI-assisted solutions for guests (booking bots and applications). The gym is where I go when there's free time, and I love skiing and painting miniatures.",
+    "projects": [
+      {
+        "slug": "ai-automation",
+        "title": "Multi-Agent Engineering Automation",
+        "summary": "Designed an orchestration system coordinating AI agents across planning, implementation, testing and code review, with automated validation, telemetry and human approval.",
+        "notes": [
+          "Agents analyze a ticket, plan the change, implement it and check the result. Deterministic orchestration controls the order of work across models.",
+          "When a check fails, agents correct the error and repeat the check. A person must approve the result. I use telemetry and benchmarks to compare workflow configurations."
+        ]
+      },
+      {
+        "slug": "nora",
+        "title": "Nora — Booking & Business Automation",
+        "summary": "Designed and developed a web application and Telegram booking bot for my tabletop gaming club in Kyiv, which serves approximately 200 guests per month. The project provides a real-world environment for experimenting with AI-assisted software development, automated testing and engineering workflows.",
+        "notes": [
+          "Guests can book a table on the web or through Telegram. The two interfaces give customers different ways to complete the same task.",
+          "As the club owner and developer, I can assess the software from both sides of a booking. The monthly figure describes guests at the club, not bot usage."
+        ]
+      },
+      {
+        "slug": "nvsbot",
+        "title": "NVSBot — AI Chatbot Framework",
+        "summary": "Developed a framework for building AI-powered Telegram bots with OpenAI and Gemini API integrations.",
+        "notes": [
+          "Telegram provides the conversation interface. The framework lets bot developers integrate language model responses through the OpenAI and Gemini APIs.",
+          "NVSBot focuses on building bots. My separate Nora project shows how I use Telegram for a specific customer task, booking a table."
+        ]
+      }
+    ]
   },
   "uk": {
     "name": "Сергій Мельник",
-    "title": "Lead Frontend Engineer | AI Engineering Automation | Software Architecture",
+    "title": "Staff Software Engineer | Архітектура фронтенду • React • TypeScript | ШІ-агенти та продуктивність розробників",
     "profile": {
       "paragraphs": [
-        "Маю понад 15 років досвіду в розробці програмного забезпечення, з них понад 8 років — у технічному керівництві. Мій девіз — «Перевіряй результати роботи ШІ, а не своє везіння».",
-        "Переважно використовую TypeScript, Claude Code, Antigravity CLI та Codex. Ще у 2022 році почав використовувати ШІ для розробки ПЗ. Моє захоплення — проєктування систем автоматизації інженерних процесів."
+        "Я Staff Software Engineer із понад 15 роками досвіду в розробці програмного забезпечення, з них понад 8 років у технічному керівництві. Спеціалізуюся на архітектурі фронтенду, продуктивності розробників і розробці за допомогою ШІ.",
+        "Спроєктував з нуля понад 20 застосунків, керував розподіленими командами до 10 інженерів і працював над продуктами для мільйонів користувачів.",
+        "З 2022 року досліджую, як ШІ може покращити життєвий цикл розробки програмного забезпечення. Зараз проєктую багатоагентні системи, які автоматизують завдання, перевіряють результати й вимірюють власну ефективність.",
+        "Мій принцип простий. Перевіряй результати роботи ШІ, а не своє везіння."
       ],
       "achievements": {
         "heading": "Досягнення:",
         "items": [
-          "Спроєктував з нуля архітектуру 20+ застосунків.",
-          "Розробив багатоагентну систему ШІ з рекурсивним самовдосконаленням для автоматизації інженерних процесів.",
+          "Створив багатоагентну систему з автоматизованими перевірками та обов’язковим схваленням людиною.",
           "Випробував робочі процеси із ШІ в межах пілотного впровадження на проєкті з 200 учасниками та 20 млн користувачів.",
           "Розробив процес рефакторингу за допомогою ШІ, щоб модернізувати спільні компоненти застосунку без зміни їхньої поведінки. Для виявлення візуальних регресій використав Playwright.",
           "Автоматизував масштабні міграції між фреймворками за допомогою кодмодів на основі AST."
         ]
       },
       "highlights": [
-        "Поточний стек технологій: TypeScript, React, Node.js, оркестрація ШІ-агентів.",
-        "Мови попередніх проєктів: Ruby, PHP, Python, CoffeeScript, C#.",
-        "Поточні інтереси: повна автоматизація життєвого циклу розробки ПЗ за допомогою ШІ"
-      ],
-      "closing": "Зацікавилися? Поговорімо про те, чим я можу бути корисним вашій команді чи проєкту."
+        "Основні компетенції — React, TypeScript, Node.js, архітектура фронтенду, оркестрація ШІ-агентів."
+      ]
     },
     "jobs": [
       {
         "title": "Staff Engineer",
         "company": "Trinetix",
         "years": "Жовтень 2022 - дотепер",
-        "achievements": {
-          "heading": "Найважливіші досягнення:",
-          "items": [
-            "Спроєктував і впровадив багатоагентний робочий процес, що автоматизує аналіз завдань, планування, реалізацію, тестування та перевірку коду. Процес самовдосконалюється на основі даних телеметрії та передбачає обов’язкове схвалення людиною.",
-            "Під час пілотного впровадження випробував конфігурації ШІ-субагентів, зокрема правила, навички, робочі процеси, лінтери та засоби спостереження. Над проєктом працюють близько 200 учасників, а продуктом користуються близько 20 млн людей.",
-            "Оптимізував рендеринг DOM і вебанімації, щоб на пристроях з обмеженими ресурсами досягти продуктивності, близької до продуктивності нативних застосунків.",
-            "Спроєктував розширюваний рекламний фреймворк, який об’єднує кількох постачальників реклами за допомогою єдиного інтерфейсу та компонентів React для повторного використання."
-          ]
-        },
-        "description": "Керував розподіленими командами по 5–10 інженерів, координував технічну роботу команд у різних регіонах, проводив технічні співбесіди та був наставником інженерів."
+        "groups": [
+          {
+            "heading": "ШІ та продуктивність розробників",
+            "items": [
+              "Автоматизував аналіз завдань, планування, реалізацію, тестування та перевірку коду за допомогою кількох ШІ-агентів.",
+              "Налаштував детерміновану оркестрацію агентів з автоматичною перевіркою та обов’язковим схваленням людиною. Використовував телеметрію для вдосконалення процесу.",
+              "Випробував розробку за допомогою ШІ на проєкті з близько 200 учасниками та 20 млн користувачів.",
+              "Розробив процес рефакторингу за допомогою ШІ з візуальними регресійними тестами у Playwright.",
+              "Запровадив порівняльне тестування та моніторинг ефективності ШІ-процесів."
+            ]
+          },
+          {
+            "heading": "Архітектура й продуктивність фронтенду",
+            "items": [
+              "Створив рекламний фреймворк на React для інтеграції кількох постачальників реклами.",
+              "Оптимізував рендеринг DOM та анімації на пристроях з обмеженими ресурсами.",
+              "Автоматизував перехід з AngularJS на Preact, а згодом на React за допомогою перетворень абстрактного синтаксичного дерева (AST)."
+            ]
+          },
+          {
+            "heading": "Технічне керівництво",
+            "items": [
+              "Керував розподіленими командами з 5–10 інженерів у різних регіонах.",
+              "Проводив технічні співбесіди, навчав інженерів і координував виконання проєктів."
+            ]
+          }
+        ]
       },
       {
         "title": "Web Development Team Lead",
@@ -317,119 +348,91 @@
     ],
     "skills": [
       {
-        "category": "ШІ",
-        "skills": [
-          "Claude Code",
-          "Claude Design",
-          "Antigravity",
-          "Antigravity CLI",
-          "Codex CLI",
-          "ChatGPT",
-          "Cursor",
-          "Copilot",
-          "OpenAI API",
-          "Gemini API",
-          "Сервери MCP",
-          "Правила, навички, робочі процеси, спостережуваність"
-        ]
-      },
-      {
-        "category": "Гнучкі навички",
-        "skills": [
-          "Комунікація",
-          "Управління",
-          "Документація"
-        ]
-      },
-      {
-        "category": "Мови програмування",
+        "category": "Основні технології",
         "skills": [
           "TypeScript",
           "JavaScript",
-          "PHP",
-          "Ruby",
-          "CoffeeScript"
-        ]
-      },
-      {
-        "category": "Фреймворки та бібліотеки",
-        "skills": [
           "React",
-          "Preact",
           "Next.js",
-          "Ember.js",
-          "Angular",
-          "AngularJS"
+          "Node.js"
         ]
       },
       {
-        "category": "CSS-препроцесори та бібліотеки",
+        "category": "Розробка з ШІ",
         "skills": [
-          "CSS",
-          "Sass",
-          "Less",
-          "Styled Components",
-          "Bootstrap",
-          "MUI",
-          "Ant Design"
+          "ШІ-агенти",
+          "Оркестрація агентів",
+          "MCP",
+          "OpenAI API",
+          "Gemini API",
+          "Оцінювання ШІ"
         ]
       },
       {
-        "category": "Керування станом",
+        "category": "Інструменти ШІ",
         "skills": [
-          "Redux",
-          "RxJS",
-          "Recoil"
+          "Claude Code",
+          "Codex",
+          "Antigravity",
+          "Cursor",
+          "Copilot"
         ]
       },
       {
-        "category": "Інструменти тестування",
+        "category": "Архітектура",
         "skills": [
+          "Архітектура ПЗ",
+          "Архітектура фронтенду",
+          "Оптимізація продуктивності",
+          "AST"
+        ]
+      },
+      {
+        "category": "Продуктивність розробників",
+        "skills": [
+          "Автоматизація",
           "Playwright",
-          "Karma",
-          "Mocha",
-          "Jest",
-          "Jasmine",
-          "Enzyme",
-          "TestCafe",
-          "Protractor",
-          "Cypress"
-        ]
-      },
-      {
-        "category": "Інструменти збирання",
-        "skills": [
-          "Vite",
-          "Webpack",
-          "Rollup",
-          "Turborepo",
-          "Lerna"
-        ]
-      },
-      {
-        "category": "Спеціалізовані бібліотеки та інструменти",
-        "skills": [
-          "Mapbox",
-          "Chart.js",
-          "turf",
-          "codemod",
-          "jscodeshift"
-        ]
-      },
-      {
-        "category": "Інструменти DevOps та інтеграції",
-        "skills": [
+          "Codemods",
           "GitHub Actions",
-          "Slack API",
-          "LaunchDarkly"
+          "CI/CD"
         ]
       },
       {
-        "category": "Спостережуваність",
+        "category": "Моніторинг",
         "skills": [
           "Sentry",
           "Datadog",
-          "New Relic"
+          "New Relic",
+          "Телеметрія ШІ"
+        ]
+      },
+      {
+        "category": "Технічне керівництво",
+        "skills": [
+          "Керування командами",
+          "Наставництво",
+          "Технічні співбесіди",
+          "Оцінювання результатів роботи"
+        ]
+      },
+      {
+        "category": "Попередні технології",
+        "skills": [
+          "AngularJS",
+          "Angular",
+          "Preact",
+          "Ember.js",
+          "CoffeeScript",
+          "Ruby",
+          "PHP",
+          "Python",
+          "C#",
+          "Protractor",
+          "Jasmine",
+          "Karma",
+          "Enzyme",
+          "Recoil",
+          "Lerna"
         ]
       }
     ],
@@ -473,6 +476,35 @@
         "level": "Рідна"
       }
     ],
-    "hobbies": "Я створив і є власником клубу настільних ігор у Києві, який щомісяця відвідують близько 200 гостей. Мені подобається вдосконалювати сервіс клубу, розробляючи для відвідувачів рішення на основі штучного інтелекту (боти для бронювання, спеціальні додатки). У вільний час відвідую спортзал, а також захоплююся катанням на лижах і розписом мініатюр."
+    "hobbies": "Я створив і є власником клубу настільних ігор у Києві, який щомісяця відвідують близько 200 гостей. Мені подобається вдосконалювати сервіс клубу, розробляючи для відвідувачів рішення на основі штучного інтелекту (боти для бронювання, спеціальні додатки). У вільний час відвідую спортзал, а також захоплююся катанням на лижах і розписом мініатюр.",
+    "projects": [
+      {
+        "slug": "ai-automation",
+        "title": "Багатоагентна автоматизація розробки",
+        "summary": "Спроєктував систему, яка координує ШІ-агентів від планування до перевірки коду. Вона поєднує автоматичні перевірки, телеметрію та схвалення людиною.",
+        "notes": [
+          "Агенти аналізують завдання, складають план, змінюють код і перевіряють результат. Правила оркестрації визначають послідовність кроків.",
+          "Коли перевірка виявляє помилку, агенти виправляють її й повторюють перевірку. Остаточне рішення приймає людина. Для порівняння конфігурацій використовую телеметрію."
+        ]
+      },
+      {
+        "slug": "nora",
+        "title": "Nora — автоматизація бронювань",
+        "summary": "Створив вебзастосунок і Telegram-бота для бронювання столів у власному київському клубі настільних ігор. Клуб приймає близько 200 гостей на місяць.",
+        "notes": [
+          "Гості можуть забронювати стіл на сайті або в Telegram. Обидва інтерфейси розв’язують одне завдання в різних умовах.",
+          "Як власник клубу й розробник, я використовую ці застосунки для експериментів з автоматизованим тестуванням та розробкою за допомогою ШІ."
+        ]
+      },
+      {
+        "slug": "nvsbot",
+        "title": "NVSBot — фреймворк для ШІ-ботів",
+        "summary": "Розробив фреймворк для створення Telegram-ботів з інтеграціями OpenAI API та Gemini API.",
+        "notes": [
+          "Telegram надає інтерфейс для спілкування. Фреймворк дає змогу розробникам додавати відповіді мовних моделей через API OpenAI та Gemini.",
+          "NVSBot призначений для розробників ботів. Окремий проєкт Nora показує, як я застосовую Telegram для бронювання столів."
+        ]
+      }
+    ]
   }
 }

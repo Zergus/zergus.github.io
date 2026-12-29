@@ -23,25 +23,27 @@ fs.readFile(jsonFilePath, "utf8", (err, data) => {
 
   // Add profile
   mdLines.push("### 📝 Profile");
-  const { paragraphs, achievements, highlights, closing } = cvData.profile;
+  const { paragraphs, achievements, highlights } = cvData.profile;
   paragraphs.forEach((paragraph) => mdLines.push(paragraph, ""));
   mdLines.push(`**${achievements.heading}**`, "");
   achievements.items.forEach((item) => mdLines.push(`- ${item}`));
-  mdLines.push("", highlights.join("<br>\n"), "", closing, "");
+  mdLines.push("", highlights.join("<br>\n"), "");
 
   // Add jobs
   mdLines.push("### 🛠 Work Experience");
   cvData.jobs.forEach((job) => {
     mdLines.push(`- **${job.title}** at *${job.company}* (${job.years})`);
-    if (job.achievements) {
-      mdLines.push("", `  **${job.achievements.heading}**`, "");
-      job.achievements.items.forEach((item) => mdLines.push(`  - ${item}`));
-      mdLines.push("", `  ${job.description}`, "");
-    } else {
-      mdLines.push(`  - ${job.description}`);
+    for (const group of job.groups || []) {
+      mdLines.push("", '  **' + group.heading + '**', "");
+      group.items.forEach(item => mdLines.push("  - " + item));
     }
+    if (job.description) mdLines.push('  - ' + job.description);
+    mdLines.push("");
   });
-  mdLines.push("");
+  mdLines.push("### Selected projects", "");
+  for (const project of cvData.projects) {
+    mdLines.push('#### [' + project.title + '](https://zergus.github.io/projects/' + project.slug + '/)', "", project.summary, "");
+  }
 
   // Add skills
   mdLines.push("### 🌟 Skills");

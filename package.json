@@ -6,9 +6,9 @@
     "doc": "docs"
   },
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1",
-    "start": "webpack serve --mode development",
-    "build": "webpack --mode production",
+    "test": "npm run build && node scripts/check.js",
+    "start": "npm run build && python3 -m http.server 8080 --bind 127.0.0.1 --directory build",
+    "build": "webpack --mode production && node scripts/build.js",
     "build:md": "node ./scripts/generate-md.js"
   },
   "repository": {

@@ -1,6 +1,6 @@
-import React, { useEffect, useState } from "react";
+import React from "react";
 import data from "../data/info.json";
-import { LANGUAGES, SUPPORTED_LANGUAGES } from "../types/common";
+import { LANGUAGES } from "../types/common";
 
 const sectionLabels = {
   [LANGUAGES.en]: {
@@ -52,46 +52,42 @@ function Achievements({ heading, items }: typeof data.en.profile.achievements) {
   );
 }
 
-const CV = () => {
-  const language = new URLSearchParams(window.location.search).get("lang");
-  const [locale, setLocale] = useState(language && SUPPORTED_LANGUAGES.includes(language) ? language : LANGUAGES.en);
-
-  const { profile } = data[locale];
-
-  useEffect(() => {
-    document.title = `${data[locale].name} — ${data[locale].title}`;
-  }, [locale]);
-
-  const updateLanguage = (lang: string) => {
-    setLocale(lang);
-    const url = new URL(window.location.href);
-    url.searchParams.set('lang', lang);
-    window.history.replaceState(null, "", url.toString());
-  };
+export default function CV({ locale, slug }: { locale: LANGUAGES; slug?: string }) {
+  const { profile, projects, name } = data[locale];
+  const uk = locale === LANGUAGES.uk;
+  const home = uk ? "/uk/" : "/";
+  const project = projects.find(item => item.slug === slug);
+  const path = slug ? "projects/" + slug + "/" : "";
+  const nav = <nav>
+    <a href={home}>{name}</a>
+    <a href={uk ? "/" + path : "/uk/" + path} hrefLang={uk ? "en" : "uk"}>
+      {uk ? "English" : "Українська"}
+    </a>
+  </nav>;
+  const links = <section id="projects">
+    <h2>{uk ? "Вибрані проєкти" : "Selected projects"}</h2>
+    {projects.filter(item => item !== project).map(item => (
+      <article key={item.slug}>
+        <h3><a href={home + "projects/" + item.slug + "/"}>{item.title} ↗</a></h3>
+        {!project && <p>{item.summary}</p>}
+      </article>
+    ))}
+  </section>;
+  if (project) return <main className="project">
+    {nav}
+    <a href={home + "#projects"}>{uk ? "← До резюме" : "← Back to CV"}</a>
+    <h1>{project.title}</h1>
+    <p className="lead">{project.summary}</p>
+    <h2>{uk ? "Технічний огляд" : "Technical overview"}</h2>
+    {project.notes.map(note => <p key={note}>{note}</p>)}
+    {links}
+  </main>;
 
   return (
-    <div className="container mx-auto p-4 sm:p-8">
-      <div className="border-b-2 mb-4 pb-4 flex justify-between">
-        <div>
-        <h1 className="prose prose-xl text-4xl md:text-6xl font-bold uppercase mb-4">
-          {data[locale].name}
-        </h1>
-        <p className="text-lg sm:text-xl">{data[locale].title}</p>
-        </div>
-        <div>
-          <div className="flex space-x-4 text-lg">
-            {SUPPORTED_LANGUAGES.map((lang, idx) => (
-              <>
-              {idx > 0 && <span>|</span>}
-              <a href="#" onClick={() => updateLanguage(lang)} className={locale === lang ? "text-gray-500" : "text-blue-500 font-bold underline"}>{lang}</a>
-              </>
-              
-            ))}
-          </div>
-        </div>
-      </div>
-
-      <div className="flex flex-col sm:flex-row">
+    <main>
+      {nav}
+      <header><h1>{name}</h1><p>{data[locale].title}</p></header>
+      <div className="flex flex-col-reverse sm:flex-row">
         <div className="w-full sm:w-1/3 border-r-0 sm:border-r-2 pr-0 sm:pr-4 pb-4 sm:pb-0">
           <div className="mb-6">
             <h2 className="text-2xl font-semibold mb-4 w-full">
@@ -122,11 +118,11 @@ const CV = () => {
               <div key={index} className="mb-4">
                 <h3 className="text-lg font-semibold mb-2">{category}:</h3>
                 <ul
-                  className="flex flex-wrap gap-4 list-inside list-disc"
+                  className="flex flex-wrap gap-2 tags"
                   role="list"
                 >
                   {skills.map((skill, i) => (
-                    <li key={i} className="text-base underline" role="listitem">
+                    <li key={i} className="text-base" role="listitem">
                       {skill}
                     </li>
                   ))}
@@ -147,10 +143,11 @@ const CV = () => {
               <div>
                 {profile.highlights.map((line) => <p key={line}>{line}</p>)}
               </div>
-              <p>{profile.closing}</p>
+
             </div>
           </div>
 
+          {links}
           <div className="space-y-2 sm:space-y-2">
             <h2 className="text-2xl font-semibold">
               {sectionLabels[locale].experience}
@@ -162,7 +159,7 @@ const CV = () => {
                   <h3 className="text-xl font-bold mb-3">{jobs[0].company}</h3>
                 )}
                 <div className={jobs.length > 1 ? "border-l-2 pl-4 space-y-5" : ""}>
-                  {jobs.map(({ company, description, title, years, achievements }) => (
+                  {jobs.map(({ company, description, title, years, groups }) => (
                     <section key={title + years} className="relative">
                       {jobs.length > 1 && (
                         <span aria-hidden="true" className="absolute -left-[23px] top-2 h-3 w-3 rounded-full bg-gray-400 ring-4 ring-white" />
@@ -170,8 +167,8 @@ const CV = () => {
                       <h4 className="text-xl font-bold mb-2">{title}</h4>
                       {jobs.length === 1 && <p className="text-lg text-gray-600 mb-2">{company}</p>}
                       <p className="text-sm text-gray-500 mb-2">{years}</p>
-                      {achievements && <Achievements {...achievements} />}
-                      <p className="text-base">{description}</p>
+                      {groups?.map(group => <Achievements key={group.heading} {...group} />)}
+                      {description && <p className="text-base">{description}</p>}
                     </section>
                   ))}
                 </div>
@@ -234,8 +231,6 @@ const CV = () => {
           </div>
         </div>
       </div>
-    </div>
+    </main>
   );
-};
-
-export default CV;
+}
