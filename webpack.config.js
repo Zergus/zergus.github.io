@@ -6,7 +6,7 @@ module.exports = {
   entry: "./src/index.tsx",
   output: {
     path: path.resolve(__dirname, "./build"), // Output to root directory
-    filename: "bundle.js",
+    filename: "bundle.[contenthash].js",
   },
   module: {
     rules: [
@@ -31,7 +31,7 @@ module.exports = {
     }),
     new CopyPlugin({
       patterns: [
-        { from: "src/404.html", to: "build/404.html" }, // Adjust 'src/other.html' to your file's actual location
+        { from: "src/404.html", to: "404.html" },
       ],
     }),
   ],

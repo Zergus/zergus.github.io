@@ -23,14 +23,23 @@ fs.readFile(jsonFilePath, "utf8", (err, data) => {
 
   // Add profile
   mdLines.push("### 📝 Profile");
-  mdLines.push(cvData.profile);
-  mdLines.push("");
+  const { paragraphs, achievements, highlights, closing } = cvData.profile;
+  paragraphs.forEach((paragraph) => mdLines.push(paragraph, ""));
+  mdLines.push(`**${achievements.heading}**`, "");
+  achievements.items.forEach((item) => mdLines.push(`- ${item}`));
+  mdLines.push("", highlights.join("<br>\n"), "", closing, "");
 
   // Add jobs
   mdLines.push("### 🛠 Work Experience");
   cvData.jobs.forEach((job) => {
     mdLines.push(`- **${job.title}** at *${job.company}* (${job.years})`);
-    mdLines.push(`  - ${job.description}`);
+    if (job.achievements) {
+      mdLines.push("", `  **${job.achievements.heading}**`, "");
+      job.achievements.items.forEach((item) => mdLines.push(`  - ${item}`));
+      mdLines.push("", `  ${job.description}`, "");
+    } else {
+      mdLines.push(`  - ${job.description}`);
+    }
   });
   mdLines.push("");
 
@@ -40,6 +49,33 @@ fs.readFile(jsonFilePath, "utf8", (err, data) => {
     mdLines.push(`- **${skill.category}**: ${skill.skills.join(", ")}`);
   });
   mdLines.push("");
+
+  mdLines.push("### 📇 Details");
+  cvData.details.forEach(({ label, value, link }) => {
+    const text = link ? `[${value}](${link})` : value;
+    mdLines.push(`- **${label}**: ${text}`);
+  });
+  mdLines.push("");
+
+  mdLines.push("### 🏅 Certifications");
+  cvData.certifications.forEach(({ title, issuer, link }) => {
+    mdLines.push(`- [${title}](${link}) — ${issuer}`);
+  });
+  mdLines.push("");
+
+  mdLines.push("### 🎓 Education");
+  cvData.education.forEach(({ degree, school, years }) => {
+    mdLines.push(`- **${degree}** at *${school}* (${years})`);
+  });
+  mdLines.push("");
+
+  mdLines.push("### 🌐 Languages");
+  cvData.languages.forEach(({ language, level }) => {
+    mdLines.push(`- **${language}**: ${level}`);
+  });
+  mdLines.push("");
+
+  mdLines.push("### 🎨 Hobbies", cvData.hobbies, "");
 
   // Convert the array of lines into a single Markdown-formatted string
   const mdContent = mdLines.join("\n");

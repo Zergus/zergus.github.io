@@ -1,53 +1,100 @@
 {
   "en": {
     "name": "Serhii Melnyk",
-    "title": "JavaScript Software Developer",
-    "profile": "With more than 10 years experience in the web industry, I specialize in JavaScript development since 2011. My skill set isn't just about coding; it's about providing holistic solutions. From troubleshooting complex issues to pioneering the implementation of cutting-edge technologies, I have a proven track record of delivering robust, scalable, and maintainable solutions. My expertise extends to reviving legacy codebases, efficiently refactoring extensive lines of code, and putting together rigorous unit and integration tests. I take a thoughtful approach to software architecture and can readily adapt or establish project structures that set the foundation for successful long-term development. In essence, my philosophy is: \"More thinking, less writing.\" I believe that the core of programming is about automation and problem-solving, not just churning out lines of code. Intrigued? Let's talk about how I can add value to your team or project.",
+    "title": "Lead Frontend Engineer | AI Engineering Automation | Software Architecture",
+    "profile": {
+      "paragraphs": [
+        "15+ years of engineering and 8+ years of technical leadership. My motto is \"Test AI output, not your luck.\"",
+        "Primarily use TypeScript, Claude Code, Antigravity CLI, and Codex. Early adopter of AI-assisted development since 2022. My passion is designing engineering automation systems."
+      ],
+      "achievements": {
+        "heading": "Achievements:",
+        "items": [
+          "Architected 20+ applications from scratch.",
+          "Developed multi-agent AI engineering automation with recursive self-improvement.",
+          "Piloted AI workflows on a project serving 20M users with 200 contributors.",
+          "Developed an AI-assisted refactoring workflow using Playwright visual regression testing to modernize shared application components while preserving existing behavior.",
+          "Automated large-scale framework migrations using AST-based codemods."
+        ]
+      },
+      "highlights": [
+        "Current Tech Stack: TypeScript, React, Node.js, AI agent orchestration.",
+        "Languages from past projects: Ruby, PHP, Python, CoffeeScript, C#.",
+        "Current Interests: fully automated AI SDLC"
+      ],
+      "closing": "Intrigued? Let's talk about how I can add value to your team or project."
+    },
     "jobs": [
       {
-        "title": "Web Team Lead",
+        "title": "Staff Engineer",
         "company": "Trinetix",
-        "years": "2023 - now",
-        "description": "Responsible for team overseeing development of framework and application based on framework that involves geospatial data analysis and visualization using Mapbox and Next.js for farm fields. Writing technical documentation for solution design and project structure. Reviewing and helping out with pull requests. Performing technical interviews, providing feedback for candidates. Ensuring pleasing and fast communication between foreign co-workers and teams. Coaching and mentoring colleagues. Responsible for development of PoC."
+        "years": "Oct 2022 - Present",
+        "achievements": {
+          "heading": "Most notable achievements:",
+          "items": [
+            "Designed and implemented a multi-agent engineering workflow automating ticket analysis, planning, implementation, testing and review, with telemetry-driven self-improvement and mandatory human approval.",
+            "Piloted AI subagent configurations covering rules, skills, workflows, linters, and observability. The project has ~200 contributors and serves ~20M users.",
+            "Optimized DOM rendering and web animations to achieve near-native performance on resource-constrained devices.",
+            "Designed an extensible advertising framework integrating multiple ad providers through a unified interface and reusable React components."
+          ]
+        },
+        "description": "Led distributed engineering teams of 5–10 engineers, coordinated technical delivery across regions, conducted technical interviews and mentored engineers."
       },
       {
-        "title": "Front-End Team Lead",
+        "title": "Web Development Team Lead",
         "company": "Trinetix",
-        "years": "2022 - 2023",
-        "description": "Responsible for developing application that visualizes statistical data for radio stations using React, Mapbox, Chart.js, Ant Design. Performing code reviews. Responsible for development of PoC."
+        "years": "Feb 2022 - Oct 2022",
+        "description": "Delivered an interactive radio analytics platform using React, Mapbox and Chart.js. Established application architecture and developed proof-of-concept solutions. Designed frontend architecture for geospatial applications processing millions of agricultural field records. Participated in successful pre-sales, presenting rapidly developed early prototypes."
       },
       {
-        "title": "Front-End Team Lead (GrubHub dept.)",
+        "title": "Front-End Team Lead (Grubhub)",
         "company": "Trinetix",
-        "years": "2018 - 2022",
-        "description": "Responsible for developing and extending functionality of diner applications used by mullions of users. Participated in migration of applications from AngularJS to Angular, to Preact, to React. Ensuring code quality with UT and E2E tests. Overseeing developing of internal administrative services. Writing technical documentation for solution design and project structure. Reviewing and helping out with pull requests. Performing technical interviews, providing feedback for candidates. Management of outstaff team. Onboarding local and foreign newcomers. Ensuring pleasing and fast communication between co-workers and teams. Release managing and shepherding. Coaching and mentoring colleagues."
+        "years": "Jul 2018 - Feb 2022",
+        "description": "Developed customer-facing applications serving approximately 1 million users. Automated framework migrations using AST-based codemods. Managed a distributed engineering team of up to 10 people, overseeing onboarding, delivery and releases."
       },
       {
         "title": "JavaScript Developer",
         "company": "Trinetix",
-        "years": "2014 - 2018",
-        "description": "Responsible for developing various administrative applications based on AngularJS. Ensuring code quality with UT and E2E tests."
+        "years": "Sep 2014 - Jul 2018",
+        "description": "Developed and maintained enterprise administrative applications using AngularJS. Implemented automated unit and end-to-end testing."
       },
       {
         "title": "JavaScript Developer",
         "company": "GlobalLogic",
         "years": "2014 - 2014",
-        "description": "Supporting existing software based on AngularJS. Implementing new and extending existing functionality. Ensuring code quality with UT and E2E tests. Writing code documentation."
+        "description": "Maintained and extended AngularJS applications, improving reliability through automated testing."
       },
       {
-        "title": "СoffeeScript / Ruby Developer",
+        "title": "CoffeeScript / Ruby Developer",
         "company": "R&R Music",
         "years": "2013 - 2014",
-        "description": "Developing new services and features for music listening service using CoffeeScript, Ruby on Rails, EmberJS."
+        "description": "Developed features for an audio streaming service. Amazing experience with CoffeeScript (a pioneering language for both extending and simplifying JS), Ember.js, and Ruby on Rails."
       },
       {
         "title": "Junior Full-Stack Developer",
         "company": "TAVR Media",
         "years": "2011 - 2013",
-        "description": "Responsible for supporting front-end and back-end kissfm.ua, radioroks.ua, hitfm.ua using Zend, JQuery, Smarty. Integrating social sharing systems. Working with MySQL databases."
+        "description": "Developed new features for Ukrainian nationwide radio stations RadioRocks, KissFM, HitFM, and MelodiaFM using PHP and JS. Learned my first BE framework, Zend, alongside SQL and jQuery before SPAs took over the world."
       }
     ],
     "skills": [
+      {
+        "category": "AI",
+        "skills": [
+          "Claude Code",
+          "Claude Design",
+          "Antigravity",
+          "Antigravity CLI",
+          "Codex CLI",
+          "ChatGPT",
+          "Cursor",
+          "Copilot",
+          "OpenAI API",
+          "Gemini API",
+          "MCP servers",
+          "Rules, skills, workflows, observability"
+        ]
+      },
       {
         "category": "Soft Skills",
         "skills": [
@@ -72,7 +119,7 @@
           "React",
           "Preact",
           "Next.js",
-          "EmberJS",
+          "Ember.js",
           "Angular",
           "AngularJS"
         ]
@@ -93,13 +140,14 @@
         "category": "State Management",
         "skills": [
           "Redux",
-          "rxjs",
+          "RxJS",
           "Recoil"
         ]
       },
       {
         "category": "Testing Tools",
         "skills": [
+          "Playwright",
           "Karma",
           "Mocha",
           "Jest",
@@ -113,6 +161,7 @@
       {
         "category": "Bundling Tools",
         "skills": [
+          "Vite",
           "Webpack",
           "Rollup",
           "Turborepo",
@@ -132,10 +181,17 @@
       {
         "category": "DevOps and Integration Tools",
         "skills": [
-          "Github Actions",
+          "GitHub Actions",
           "Slack API",
+          "LaunchDarkly"
+        ]
+      },
+      {
+        "category": "Observability",
+        "skills": [
           "Sentry",
-          "Launch Darkly"
+          "Datadog",
+          "New Relic"
         ]
       }
     ],
@@ -150,9 +206,16 @@
         "link": "mailto:serhi.melnik@gmail.com"
       },
       {
-        "label": "Skype",
-        "value": "serhi.melnik",
-        "link": "skype:serhi.melnik?chat"
+        "label": "LinkedIn",
+        "value": "https://www.linkedin.com/in/serhiimelnyk/",
+        "link": "https://www.linkedin.com/in/serhiimelnyk/"
+      }
+    ],
+    "certifications": [
+      {
+        "title": "Claude Code in action",
+        "issuer": "Claude Academy",
+        "link": "https://academy.claude.com/verify/846c27545858d7c55eac7e359617cc61"
       }
     ],
     "education": [
@@ -160,16 +223,6 @@
         "degree": "Bachelor’s degree in Information and Measurement Systems",
         "school": "Kyiv Aviation University",
         "years": "2008 - 2012"
-      },
-      {
-        "degree": "High School Diploma",
-        "school": "Ivano-Frankivsk Physical-Technical Lyceum",
-        "years": "2005 - 2008"
-      },
-      {
-        "degree": "Secondary School Diploma",
-        "school": "Ivano-Frankivsk Secondary School #21",
-        "years": "1997 - 2005"
       }
     ],
     "languages": [
@@ -182,57 +235,104 @@
         "level": "Native"
       }
     ],
-    "hobbies": "In free time I like to paint miniatures and play tabletop games. Reading books and watching movies about Warhammer universe. Playing video games, streaming. Also I'm owner and organizer of a local tabletop games club in Kyiv."
+    "hobbies": "I've built and own a tabletop games club in Kyiv, serving ~200 guests/month. I love spending my time evolving the service that the club provides by developing AI-assisted solutions for guests (booking bots and applications). The gym is where I go when there's free time, and I love skiing and painting miniatures."
   },
   "uk": {
     "name": "Сергій Мельник",
-    "title": "Розробник програмного забезпечення JavaScript",
-    "profile": "Маючи більше десяти років досвіду в сфері веб-розробки, я спеціалізуюся на розробці JavaScript аплікацій з 2011 року. Мої навички не обмежуються написанням коду, я розробляю комплексні рішення. Від усунення складних проблем до впровадження передових технологій, я маю перевірений досвід у створенні надійних, масштабованих та підтримуваних рішень. Моя експертиза також охоплює відновлення застарілих кодових баз, ефективне рефакторування великої кількості коду та складання юніт- та інтеграційних тестів. Я підходжу до програмної архітектури з розумінням і можу легко адаптувати або створювати структури проєктів, які стануть основою для успішного довгострокового розвитку. По суті, моя філософія така: \"Більше думати, менше писати.\" Я вірю, що суть програмування полягає в автоматизації та вирішенні проблем, а не у написанні рядків коду. Зацікавлені? Давайте поговоримо про те, як я можу допомогти вашій команді чи проєкту.",
+    "title": "Lead Frontend Engineer | AI Engineering Automation | Software Architecture",
+    "profile": {
+      "paragraphs": [
+        "Маю понад 15 років досвіду в розробці програмного забезпечення, з них понад 8 років — у технічному керівництві. Мій девіз — «Перевіряй результати роботи ШІ, а не своє везіння».",
+        "Переважно використовую TypeScript, Claude Code, Antigravity CLI та Codex. Ще у 2022 році почав використовувати ШІ для розробки ПЗ. Моє захоплення — проєктування систем автоматизації інженерних процесів."
+      ],
+      "achievements": {
+        "heading": "Досягнення:",
+        "items": [
+          "Спроєктував з нуля архітектуру 20+ застосунків.",
+          "Розробив багатоагентну систему ШІ з рекурсивним самовдосконаленням для автоматизації інженерних процесів.",
+          "Випробував робочі процеси із ШІ в межах пілотного впровадження на проєкті з 200 учасниками та 20 млн користувачів.",
+          "Розробив процес рефакторингу за допомогою ШІ, щоб модернізувати спільні компоненти застосунку без зміни їхньої поведінки. Для виявлення візуальних регресій використав Playwright.",
+          "Автоматизував масштабні міграції між фреймворками за допомогою кодмодів на основі AST."
+        ]
+      },
+      "highlights": [
+        "Поточний стек технологій: TypeScript, React, Node.js, оркестрація ШІ-агентів.",
+        "Мови попередніх проєктів: Ruby, PHP, Python, CoffeeScript, C#.",
+        "Поточні інтереси: повна автоматизація життєвого циклу розробки ПЗ за допомогою ШІ"
+      ],
+      "closing": "Зацікавилися? Поговорімо про те, чим я можу бути корисним вашій команді чи проєкту."
+    },
     "jobs": [
       {
-        "title": "Web Team Lead",
+        "title": "Staff Engineer",
         "company": "Trinetix",
-        "years": "2023 - сьогодні",
-        "description": "Відповідальний за команду, яка займається розробкою фреймворку та додатків на його основі для аналізу та візуалізації геопросторових даних з використанням Mapbox і Next.js для сільськогосподарських полів. Пишу технічну документацію для проектування рішень та структури проекту. Рецензую та допомагаю з pull-запитами. Проводжу технічні співбесіди, надаю зворотний зв'язок кандидатам. Забезпечую ефективну та швидку комунікацію між закордонними співробітниками та командами. Коучу та менторую колег. Відповідальний за розробку Proof of Concept (PoC) для представлення рішень клієнтам."
+        "years": "Жовтень 2022 - дотепер",
+        "achievements": {
+          "heading": "Найважливіші досягнення:",
+          "items": [
+            "Спроєктував і впровадив багатоагентний робочий процес, що автоматизує аналіз завдань, планування, реалізацію, тестування та перевірку коду. Процес самовдосконалюється на основі даних телеметрії та передбачає обов’язкове схвалення людиною.",
+            "Під час пілотного впровадження випробував конфігурації ШІ-субагентів, зокрема правила, навички, робочі процеси, лінтери та засоби спостереження. Над проєктом працюють близько 200 учасників, а продуктом користуються близько 20 млн людей.",
+            "Оптимізував рендеринг DOM і вебанімації, щоб на пристроях з обмеженими ресурсами досягти продуктивності, близької до продуктивності нативних застосунків.",
+            "Спроєктував розширюваний рекламний фреймворк, який об’єднує кількох постачальників реклами за допомогою єдиного інтерфейсу та компонентів React для повторного використання."
+          ]
+        },
+        "description": "Керував розподіленими командами по 5–10 інженерів, координував технічну роботу команд у різних регіонах, проводив технічні співбесіди та був наставником інженерів."
       },
       {
-        "title": "Front-End Team Lead",
+        "title": "Web Development Team Lead",
         "company": "Trinetix",
-        "years": "2022 - 2023",
-        "description": "Розробив додаток для візуалізації статистичних даних радіостанцій з використанням React, Mapbox, Chart.js та Ant Design. Проводив код-рев'ю та набір в команду. Розробив Proof of Concept (PoC) для клієнта."
+        "years": "Лютий 2022 - жовтень 2022",
+        "description": "Розробив інтерактивну платформу для радіоаналітики за допомогою React, Mapbox і Chart.js. Визначив архітектуру застосунку та створив прототипи для перевірки концепцій. Спроєктував архітектуру фронтенду для геопросторових застосунків, що обробляють мільйони записів про сільськогосподарські поля. Брав участь в успішних передпродажних переговорах, демонструючи швидко створені ранні прототипи."
       },
       {
-        "title": "Front-End Team Lead (GrubHub dept.)",
+        "title": "Front-End Team Lead (Grubhub)",
         "company": "Trinetix",
-        "years": "2018 - 2022",
-        "description": "Розробив і розширив функціональність додатків для ресторанів, якими користуються мільйони користувачів. Брав участь у міграції додатків з AngularJS на Angular, Preact на React. Забезпечив якість коду за допомогою юніт-тестів та end-to-end тестування. Керував розробкою внутрішніх адміністративних сервісів. Написав технічну документацію для проектування рішень та структури проекту. Рецензував і допомагав з pull-запитами. Проводив технічні співбесіди та надавав зворотний зв'язок кандидатам. Керував командою закордонних колег. Тренував новачків як локальних, так і закордонних. Забезпечив ефективну та швидку комунікацію між співробітниками та командами. Займався управлінням релізами. Коучив та менторив колег."
+        "years": "Липень 2018 - лютий 2022",
+        "description": "Розробляв клієнтські застосунки, якими користувалися близько мільйона людей. Автоматизував міграції між фреймворками за допомогою кодмодів на основі AST. Керував розподіленою командою чисельністю до 10 інженерів, відповідав за адаптацію нових колег, виконання проєктів і випуск нових версій."
       },
       {
-        "title": "JavaScript розробник",
+        "title": "JavaScript Developer",
         "company": "Trinetix",
-        "years": "2014 - 2018",
-        "description": "Розробив різні адміністративні додатки на основі AngularJS. Забезпечив якість коду за допомогою юніт-тестів та end-to-end тестування."
+        "years": "Вересень 2014 - липень 2018",
+        "description": "Розробляв і підтримував корпоративні адміністративні застосунки на AngularJS. Впровадив автоматизоване модульне та наскрізне тестування."
       },
       {
-        "title": "JavaScript розробник",
+        "title": "JavaScript Developer",
         "company": "GlobalLogic",
         "years": "2014 - 2014",
-        "description": "Підтримував існуюче програмне забезпечення на основі AngularJS. Впроваджував нову та розширював існуючу функціональність. Забезпечив якість коду за допомогою юніт-тестів та end-to-end тестування. Писав документацію коду."
+        "description": "Підтримував і розширював функціональність застосунків на AngularJS, підвищуючи їхню надійність завдяки автоматизованому тестуванню."
       },
       {
-        "title": "СoffeeScript / Ruby розробник",
+        "title": "CoffeeScript / Ruby Developer",
         "company": "R&R Music",
         "years": "2013 - 2014",
-        "description": "Розробив нові сервіси та функції для музичного сервісу з використанням CoffeeScript, Ruby on Rails та EmberJS."
+        "description": "Розробляв функціонал для сервісу потокового аудіо. Отримав чудовий досвід роботи з CoffeeScript — мовою, що стала новаторським рішенням для розширення та спрощення JS, — а також із Ember.js та Ruby on Rails."
       },
       {
-        "title": "Молодший Full-Stack розробник",
+        "title": "Junior Full-Stack Developer",
         "company": "TAVR Media",
         "years": "2011 - 2013",
-        "description": "Підтримував фронт-енд і бек-енд сайтів kissfm.ua, radioroks.ua, hitfm.ua з використанням Zend, JQuery та Smarty. Інтегрував системи соціального обміну. Працював з базами даних MySQL."
+        "description": "Розробляв нові функціональні можливості для загальноукраїнських радіостанцій RadioRocks, KissFM, HitFM та MelodiaFM, використовуючи PHP і JS. Опанував свій перший бекенд-фреймворк — Zend, а також SQL і jQuery — ще до того, як архітектура SPA (Single Page Application) захопила світ."
       }
     ],
     "skills": [
+      {
+        "category": "ШІ",
+        "skills": [
+          "Claude Code",
+          "Claude Design",
+          "Antigravity",
+          "Antigravity CLI",
+          "Codex CLI",
+          "ChatGPT",
+          "Cursor",
+          "Copilot",
+          "OpenAI API",
+          "Gemini API",
+          "Сервери MCP",
+          "Правила, навички, робочі процеси, спостережуваність"
+        ]
+      },
       {
         "category": "Гнучкі навички",
         "skills": [
@@ -257,13 +357,13 @@
           "React",
           "Preact",
           "Next.js",
-          "EmberJS",
+          "Ember.js",
           "Angular",
           "AngularJS"
         ]
       },
       {
-        "category": "CSS препроцесори та бібліотеки",
+        "category": "CSS-препроцесори та бібліотеки",
         "skills": [
           "CSS",
           "Sass",
@@ -275,16 +375,17 @@
         ]
       },
       {
-        "category": "Управління станом",
+        "category": "Керування станом",
         "skills": [
           "Redux",
-          "rxjs",
+          "RxJS",
           "Recoil"
         ]
       },
       {
-        "category": "Тестування",
+        "category": "Інструменти тестування",
         "skills": [
+          "Playwright",
           "Karma",
           "Mocha",
           "Jest",
@@ -296,8 +397,9 @@
         ]
       },
       {
-        "category": "Збирання",
+        "category": "Інструменти збирання",
         "skills": [
+          "Vite",
           "Webpack",
           "Rollup",
           "Turborepo",
@@ -305,7 +407,7 @@
         ]
       },
       {
-        "category": "Спеціалізовані утиліти та бібліотеки",
+        "category": "Спеціалізовані бібліотеки та інструменти",
         "skills": [
           "Mapbox",
           "Chart.js",
@@ -315,58 +417,62 @@
         ]
       },
       {
-        "category": "DevOps частина та інтеграція",
+        "category": "Інструменти DevOps та інтеграції",
         "skills": [
-          "Github Actions",
+          "GitHub Actions",
           "Slack API",
+          "LaunchDarkly"
+        ]
+      },
+      {
+        "category": "Спостережуваність",
+        "skills": [
           "Sentry",
-          "Launch Darkly"
+          "Datadog",
+          "New Relic"
         ]
       }
     ],
     "details": [
       {
-        "label": "Розміщення",
+        "label": "Місцезнаходження",
         "value": "Київ, Україна"
       },
       {
-        "label": "Email",
+        "label": "Електронна пошта",
         "value": "serhi.melnik@gmail.com",
         "link": "mailto:serhi.melnik@gmail.com"
       },
       {
-        "label": "Skype",
-        "value": "serhi.melnik",
-        "link": "skype:serhi.melnik?chat"
+        "label": "LinkedIn",
+        "value": "https://www.linkedin.com/in/serhiimelnyk/",
+        "link": "https://www.linkedin.com/in/serhiimelnyk/"
+      }
+    ],
+    "certifications": [
+      {
+        "title": "Claude Code in action",
+        "issuer": "Claude Academy",
+        "link": "https://academy.claude.com/verify/846c27545858d7c55eac7e359617cc61"
       }
     ],
     "education": [
       {
         "degree": "Ступінь бакалавра в галузі інформаційних та вимірювальних систем",
-        "school": "Київський Національний Авіаційний університет",
+        "school": "Київський авіаційний університет",
         "years": "2008 - 2012"
-      },
-      {
-        "degree": "Атестат про повну загальну середню освіту",
-        "school": "Івано-Франківський Фізико-технічний ліцей",
-        "years": "2005 - 2008"
-      },
-      {
-        "degree": "Атестат про загальну середню освіту",
-        "school": "Івано-Франківська Загальноосвітня школа №21",
-        "years": "1997 - 2005"
       }
     ],
     "languages": [
       {
-        "language": "Українська",
-        "level": "Native"
-      },
-      {
         "language": "Англійська",
         "level": "C1"
+      },
+      {
+        "language": "Українська",
+        "level": "Рідна"
       }
     ],
-    "hobbies": "У вільний час люблю малювати мініатюри та грати в стратегічні настільні ігри. Читаю книги та дивлюсь фільми про всесвіт Warhammer. Граю у відеоігри, стрімлю. Також я є власником та організатором місцевого клубу настільних ігор у Києві."
-  }     
+    "hobbies": "Я створив і є власником клубу настільних ігор у Києві, який щомісяця відвідують близько 200 гостей. Мені подобається вдосконалювати сервіс клубу, розробляючи для відвідувачів рішення на основі штучного інтелекту (боти для бронювання, спеціальні додатки). У вільний час відвідую спортзал, а також захоплююся катанням на лижах і розписом мініатюр."
+  }
 }
